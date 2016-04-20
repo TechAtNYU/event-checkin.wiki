@@ -1,3 +1,4 @@
+(numbers correspond to detailed descriptons below. If ID, Name, Email is "Yes" that means they are already in the api for that person's Person record)
 * Possible people
 
 | Number | RSVP'd |  ID | Name | Email |
